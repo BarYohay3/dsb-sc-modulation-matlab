@@ -1,4 +1,4 @@
-📡 DSB-SC Modulation & Demodulation Project
+#📡 DSB-SC Modulation & Demodulation Project
 This project demonstrates Double Sideband Suppressed Carrier (DSB-SC) modulation and demodulation using MATLAB.
 It includes the complete workflow of generating signals, modulating them, demodulating them using coherent detection, applying filtering, adding noise, and detecting DTMF frequencies using the Goertzel algorithm.
 
